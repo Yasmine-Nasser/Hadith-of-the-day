@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://github.com/FortAwesome/Font-Awesome/tree/6.x/css">
+        <link rel="stylesheet" href="https://github.com/FortAwesome/Font-Awesome/tree/6.x/webfonts">
+        <link rel="stylesheet" href="css/style.css">
+        <!-- title -->
+        <link rel="shortcut icon" href="imgs/book-open-reader-solid-full.svg" type="image/x-icon">
+        <title>كنوز السنة - أحاديث نبوية عشوائية</title>
+    </head>
+    <body>
+    <div class="container">
+        <!-- <div class="hadith-icon left">
+            <i class="fa-solid fa-book-open"></i>
+        </div>
+        <div class="hadith-icon right">
+            <i class="fa-solid fa-book-open"></i>
+        </div> -->
+        <!-- header Section -->
+        <div class="header">
+            <h1>النبوية <span class="highlight">كنوز السنة</span> </h1>
+            <p class="subtitle" >استكشف أحاديث النبي صلى الله عليه وسلم </p>
+        </div>
+        <!-- hadith container -->
+        <div class="hadith-container">
+            <div class="hadith-text" id="hadith">
+                اضغط على زر "عرض حديث جديد" لرؤية الأحاديث النبوية
+            </div>
+            <div class="hadith-reference" id="reference"></div>
+            <div class="loading" id="loading">
+                <i class="fas fa-spinner"></i> جاري تحميل حديث جديد...
+            </div>
+        </div>
+        <!-- controls -->
+        <div class="controls">
+            <button class="btn" onclick="randomhadiths()">
+                <i class="fas fa-random"></i> عرض حديث جديد
+            </button>
+            <button class="btn" id="copyBtn">
+                <i class="far fa-copy"></i> نسخ الحديث
+            </button>
+            <button class="btn" id="shareBtn">
+                <i class="fas fa-share-alt"></i> مشاركة
+            </button>
+        </div>
+        <!-- counter -->
+        <div class="counter">
+            <p>عدد الأحاديث التي قرأتها: <span id="counter">0</span></p>
+        </div>
+    </div>
+    <!-- footer -->
+    <div class="footer">
+        <p>© 2023 كنوز السنة النبوية | جميع الحقوق محفوظة</p>
+        <p>هذه الصفحة لعرض أحاديث نبوية شريفة </p>
+    </div>
+    <script src="index.js"></script>
+    </body>
+</html> 
